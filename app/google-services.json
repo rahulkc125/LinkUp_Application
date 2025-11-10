@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "936717406066",
+    "project_id": "linkup-5420e",
+    "storage_bucket": "linkup-5420e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:936717406066:android:b529b9ac11e748910e17eb",
+        "android_client_info": {
+          "package_name": "com.example.linkupapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr_Ld4D8yZucBSCQXklOWUUAHF-3V_RIY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
